@@ -1,0 +1,49 @@
+channel,status,type,count,cents
+ATM,Completed,ATM Withdrawal,271,154938601
+ATM,Failed,ATM Withdrawal,291,226264416
+ATM,Pending,ATM Withdrawal,295,212709987
+Branch,Completed,Credit,84,70265794
+Branch,Completed,Fee,92,53023984
+Branch,Completed,Interest,125,99723087
+Branch,Completed,Transfer,83,47167604
+Branch,Failed,Credit,77,56243447
+Branch,Failed,Fee,85,65067708
+Branch,Failed,Interest,160,111623294
+Branch,Failed,Transfer,56,34956110
+Branch,Pending,Credit,83,53586703
+Branch,Pending,Fee,86,59397524
+Branch,Pending,Interest,138,93546891
+Branch,Pending,Transfer,75,54318766
+Mobile,Completed,Credit,104,83251448
+Mobile,Completed,Debit,95,53354046
+Mobile,Completed,Fee,74,47313775
+Mobile,Completed,Transfer,73,46604474
+Mobile,Failed,Credit,101,79812244
+Mobile,Failed,Debit,77,60686325
+Mobile,Failed,Fee,70,57801719
+Mobile,Failed,Transfer,77,61236027
+Mobile,Pending,Credit,93,68793602
+Mobile,Pending,Debit,105,72188720
+Mobile,Pending,Fee,87,64397094
+Mobile,Pending,Transfer,68,52202464
+Online,Completed,Credit,102,80283542
+Online,Completed,Debit,96,55460288
+Online,Completed,Fee,89,48305984
+Online,Completed,Interest,159,119224330
+Online,Completed,Transfer,75,42251650
+Online,Failed,Credit,90,73952599
+Online,Failed,Debit,76,63278850
+Online,Failed,Fee,107,77999582
+Online,Failed,Interest,135,99018932
+Online,Failed,Transfer,65,49164647
+Online,Pending,Credit,84,68485272
+Online,Pending,Debit,98,77834546
+Online,Pending,Fee,94,75221622
+Online,Pending,Interest,138,116343457
+Online,Pending,Transfer,62,48063874
+POS,Completed,Debit,89,52532023
+POS,Failed,Debit,95,79061254
+POS,Pending,Debit,97,64758838
+Wire Transfer,Completed,Transfer,77,43954606
+Wire Transfer,Failed,Transfer,66,49749617
+Wire Transfer,Pending,Transfer,81,63699362

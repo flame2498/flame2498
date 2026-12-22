@@ -1,0 +1,4 @@
+streamlit>=1.37,<2
+python-dotenv>=1,<2
+pymupdf>=1.26.6,<2
+tessdata.fast-eng

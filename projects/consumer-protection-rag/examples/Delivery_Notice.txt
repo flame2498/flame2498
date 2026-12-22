@@ -1,0 +1,5 @@
+Delivery notice for the fictional Aster Shop
+This invented example is for testing document search.
+Parcel tracking starts when the courier scans the shipping label.
+For a missing parcel, give the support team the tracking number and delivery postcode.
+Signed by the Aster delivery team.

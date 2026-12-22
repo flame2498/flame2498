@@ -1,0 +1,5 @@
+Returns advisory for the fictional Aster Shop
+This invented example is for testing document search.
+Customers should attach the order receipt and a photograph of the damaged item to a returns request.
+The returns team acknowledges a damaged item request within two working days.
+Signed by the Aster customer care team.
